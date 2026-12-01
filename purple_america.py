@@ -1,7 +1,4 @@
-"""
-Module: purple_america
-
-Program for visualizing election results in interesting ways.
+"""Program for visualizing election results in interesting ways.
 
 Author: <INSERT YOUR FULL NAME AND USD EMAIL HERE>
 """
